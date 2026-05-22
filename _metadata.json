@@ -1,0 +1,46 @@
+{
+  "hash": "038d89d1",
+  "configHash": "61c64881",
+  "lockfileHash": "6f7f1454",
+  "browserHash": "30fd8a5a",
+  "optimized": {
+    "react": {
+      "src": "../../react/index.js",
+      "file": "react.js",
+      "fileHash": "876bec6c",
+      "needsInterop": true
+    },
+    "react-dom": {
+      "src": "../../react-dom/index.js",
+      "file": "react-dom.js",
+      "fileHash": "8c2cc4f6",
+      "needsInterop": true
+    },
+    "react/jsx-dev-runtime": {
+      "src": "../../react/jsx-dev-runtime.js",
+      "file": "react_jsx-dev-runtime.js",
+      "fileHash": "28f402cd",
+      "needsInterop": true
+    },
+    "react/jsx-runtime": {
+      "src": "../../react/jsx-runtime.js",
+      "file": "react_jsx-runtime.js",
+      "fileHash": "f188da42",
+      "needsInterop": true
+    },
+    "react-dom/client": {
+      "src": "../../react-dom/client.js",
+      "file": "react-dom_client.js",
+      "fileHash": "7eb7ea8e",
+      "needsInterop": true
+    }
+  },
+  "chunks": {
+    "chunk-AQ3CSJIS": {
+      "file": "chunk-AQ3CSJIS.js"
+    },
+    "chunk-BSNCPAQV": {
+      "file": "chunk-BSNCPAQV.js"
+    }
+  }
+}
